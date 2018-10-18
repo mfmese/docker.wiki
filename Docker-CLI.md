@@ -56,3 +56,4 @@
 * docker-machine version : docker client ve server bilgilerini listeler
 * docker machine help : docker command bilgilerini listeler
 * docker-machine env default : docker environment bilgilerini listeler
+* docker run --name mongo -d mongo : mongo image docker hub indirir ve çalıştırır.
