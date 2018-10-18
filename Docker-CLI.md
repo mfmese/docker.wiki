@@ -49,3 +49,10 @@
 * docker exec <container_id> <command>	Çalışan bir Container içinde bir komut koşturmak için kullanılır
 * docker exec -it <container_id> /bin/bash	Çalışan bir Container içinde terminal açmak için kullanılır. İlgili Image’da /bin/bash bulunduğu varsayımı ile
 * docker attach <container_id>	Önceden detached modda -d başlatılan bir Container’a attach olmak için kullanılır
+
+
+-----------------------------------------------------------
+* docker-machine ls : çalışan docker bilgilerini listeler
+* docker-machine version : docker client ve server bilgilerini listeler
+* docker machine help : docker command bilgilerini listeler
+* docker-machine env default : docker environment bilgilerini listeler
