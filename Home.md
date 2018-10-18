@@ -41,5 +41,11 @@
 * Kullanıcının Docker Daemon ile iletişim kurabilmesi için gerekli komut setini sağlamaktadır.
 * Registery'den yeni image indirilmesi, image'den yeni bir container ayağa kaldırılması, çalışan container'ın durdurulması, yeniden başlatılması, container'lara işlemci ve RAM sınırlarının atanması gibi komutları kullanıcıdan alarak Docker Daemon iletmesinden sorumludur. 
 ## Docker Registery 
-* 
+* Docker Image'ları cloud üzerinde tutmanın bir yoludur.
+* DockerHub'da image'lar ücretsiz ve sınırsız indirilebilir. Açık veya kapalı kaynaklı image'lar yüklenebilir.
+* Container'lar Image'lardan oluşturulur. Image'lar ise Docker Registery üzerinde tutulur. 
+* Örneğin: Ubuntu üreticisi Canonical dockerhub'da officail repository'lerde tutmakta ve ubuntu versiyonlarını bu repository üzerinde yayınlamaktadır. Ubuntu image kullanarak bir container oluşturmak isteyenler direk bu image kullanabilirler. 
+## Docker Repository
+* Bir grup Image oluşturulduğu yapılardır. 
+* Bir repository üzerindeki değişik image'lar taglenerek farklı versiyonlar yönetilebilir. 
 # Uygulama
