@@ -20,6 +20,8 @@
 * Docker temel 2 parçadan oluşmaktadır. 1.si Linux kernel'a direkt iletişim sağlayan docker daemon, 2.si bu daemon motor ile iletişim kurmamıza olanak sağlayan Docker CLI(command line interface)
 * Docker Deamon ve Docker CLI linux üzerinde direkt olarak çalışabilmektedir. 
 * Windows ve Mac OS üzerinde ise Docker CLI çalışmaktadır. Docker Daemon ise bu işletim sistemlerinde Hypervisor, VMware, virtualbox, Hyperkit, Hyper-V yardımı ile linux üzerinde çalışmaktadır.
+* Docker CLI ve Docker Daemon TCP ile haberleşmektedirler. DockerCLI dan verilen komutlar TCP ile Engine iletilmekte ve işlenip cevaplanmaktadır. Bu sayede windows ve macos işletim sistemleride docker çalışabilemektedir. Docker CLI ve Docker Daemon Linux işletim isteminde aynı makina üzerinde olduğundan daha hızlı çalışmaktadır.
+* Windows ve Mac Os mimarisi ise Docker CLI -> Docker Host (Linux VM) -> Docker Daemon şeklindedir.
 
 # Terimler
 ## Image
