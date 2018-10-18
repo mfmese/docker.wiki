@@ -10,18 +10,18 @@
 
 # Ne için kullanılır?
 * Benim makinamda çalışıyor başka makinada çalışmıyor sorunu çözümüdür. Aynı image Prod, test ve dev ortamlarında kullanılabilir. platform farklılığından kaynaklanan problemler aynı platforma sahip olarak giderilmiş olur.
-* Geliştirme ortamını standardize eder. docker compose up ile geliştirici ortamını hazırlar.
-* Devops, Test ve entegrasyon ortamı kurulumlarını kolaylaştırır. var olan CI (continuous integration) bakımının yapılmasını pipeline oluşturarak kolaylaştırmaktadır.
-* Microservis mimarisi için ortamı kolay ve hızlı bir şekilde kullanıma hazırlar. 
-* Gittikçe artan cloud gereksinimlerine cevap vermek.
-* özellikle PaaS sağlayıcılarından biri olan Solomon DotCloud, Linux Container (LXC) kulllanarak daha az maliyetli, daha performanslı ve daha az down time bir hizmet sunmak için kullanılır.
+* Geliştirme ortamını standardize eder. **docker compose up** ile geliştirici ortamını hazırlar.
+* **Devops**, Test ve entegrasyon ortamı kurulumlarını kolaylaştırır. var olan CI (continuous integration) bakımının yapılmasını pipeline oluşturarak kolaylaştırmaktadır.
+* **Microservis **mimarisi için ortamı kolay ve hızlı bir şekilde kullanıma hazırlar. kullanım oranları artan servislerin genişletilebilmesi veya kullanılmayan node'ların hızlı bir şekilde kapatılmasını sağlar. Microservis de olduğu gibi docker da her uygulama tek bir container içerisinde çalıştığı için uyumludurlar.
+* Gittikçe artan **cloud **gereksinimlerine cevap vermek.
+* özellikle **PaaS **sağlayıcılarından biri olan Solomon DotCloud, Linux Container (LXC) kulllanarak daha az maliyetli, daha performanslı ve daha az down time bir hizmet sunmak için kullanılır.
 * Container teknolojisi, Hypervisor teknolojisine göre sanallaştırma için gerekli disk alanından önemli tasarruf sağlar.
 * * Hypervisor ile 7GB disk alanı, 2GB RAM ve 1 core gerekiyorsa. 20 adet sanal sunucu için bu isterleri 20 ile çarpmak gerekir. Bu ihtiyaçların tamamı sadece işletim sistemi için kullanılacaktır. Bunun yerine LXC gibi bir container kullanırsak tüm containerler sadece 7GB disk alanı, 2GB RAM ve 1 core kullanması yeterli olacaktır.
 * * Hypervisorler ile sanallaştırmada her işletim sistemi için ayrı ayrı bakım güncelleme ve güvenlik yamalarının yapılması gerekirken. Container kullanılarak yapılan sanallaştırmada sadece bir işletim sistemi bakımı yeterli olacaktır. 
 * Bir web server, bir app server birde database server olduğunu düşünelim. docker bu 3 bileşenin tek bir container içine konulması yerine ayrı ayrı containerlarda çalıştırılmasını önermektedir.
 * * ayrı ayrı containerlarda çalışan bileşenler gerektiği durumlarda teker teker genişletilebilir. web server isteklerini karşılamaz duruma gelirse web server'ı koyduğumuz container'ı çoğaltarak gerekli işlem gücünü sağlamış oluruz. 
 * * microservis mimarisini de desteklemektedir. "do one thing and do it well"
-
+* Multitenant sistemlerde tenancy mantığını uygulama seviyesinden çıkarmayı sağlar.
 # Mimari
 * Docker temel 2 parçadan oluşmaktadır. 1.si Linux kernel'a direkt iletişim sağlayan docker daemon, 2.si bu daemon motor ile iletişim kurmamıza olanak sağlayan Docker CLI(command line interface)
 * Docker Deamon ve Docker CLI linux üzerinde direkt olarak çalışabilmektedir. 
