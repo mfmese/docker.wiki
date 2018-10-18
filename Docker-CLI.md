@@ -16,7 +16,7 @@
 * docker exec -it <container_id> /bin/bash : container için bir bash shell açmaktadır. -i interaktif terminal -t ise terminal attach olmasını belirtir. 
 * docker kill <container_id> : container dan çıkışı sağlar.
 
-
+-----------------------------------------------------
 
 * docker images	Lokal registery’de mevcut bulunan Image’ları listeler
 * docker ps	Halihazırda çalışmakta olan Container’ları listeler
