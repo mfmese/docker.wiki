@@ -15,8 +15,9 @@
 * docker run -pd 8080:80 nginx : Nginx image indirip 8080 portunda sunarak çalıştırmaktadır. -d parametresi terminalin kitlenmesini  önleyerek çalıştırır. -p port bilgisidir. localhost:8080 üzerinden erişim sağlanır. 8080 üzerinden gelen istekler nginx üzeirinde configure edilmiş 80 portuna yönlendirilir.
 * docker exec -it <container_id> /bin/bash : container için bir bash shell açmaktadır. -i interaktif terminal -t ise terminal attach olmasını belirtir. 
 * docker kill <container_id> : container dan çıkışı sağlar.
-`
-Komut	Açıklaması
+
+
+
 docker images	Lokal registery’de mevcut bulunan Image’ları listeler
 docker ps	Halihazırda çalışmakta olan Container’ları listeler
 docker ps -a	Docker Daemon üzerindeki bütün Container’ları listeler
