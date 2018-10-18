@@ -9,6 +9,12 @@
 * Docker LXC bağımlıllığından kurtularak kendi bünyesinde libcontainer oluşturmuştur. Bunun amacı Docker'ın daha hızlı geliştirilebilmesidir.
 
 # Ne için kullanılır?
+* Benim makinamda çalışıyor başka makinada çalışmıyor sorunu çözümüdür. Aynı image Prod, test ve dev ortamlarında kullanılabilir. platform farklılığından kaynaklanan problemler aynı platforma sahip olarak giderilmiş olur.
+* Geliştirme ortamını standardize eder. docker compose up ile geliştirici ortamını hazırlar.
+* Devops, Test ve entegrasyon ortamı kurulumlarını kolaylaştırır. var olan CI (continuous integration) bakımının yapılmasını pipeline oluşturarak kolaylaştırmaktadır.
+* Microservis mimarisi için ortamı kolay ve hızlı bir şekilde kullanıma hazırlar. 
+* Gittikçe artan cloud gereksinimlerine cevap vermek.
+* özellikle PaaS sağlayıcılarından biri olan Solomon DotCloud, Linux Container (LXC) kulllanarak daha az maliyetli, daha performanslı ve daha az down time bir hizmet sunmak için kullanılır.
 * Container teknolojisi, Hypervisor teknolojisine göre sanallaştırma için gerekli disk alanından önemli tasarruf sağlar.
 * * Hypervisor ile 7GB disk alanı, 2GB RAM ve 1 core gerekiyorsa. 20 adet sanal sunucu için bu isterleri 20 ile çarpmak gerekir. Bu ihtiyaçların tamamı sadece işletim sistemi için kullanılacaktır. Bunun yerine LXC gibi bir container kullanırsak tüm containerler sadece 7GB disk alanı, 2GB RAM ve 1 core kullanması yeterli olacaktır.
 * * Hypervisorler ile sanallaştırmada her işletim sistemi için ayrı ayrı bakım güncelleme ve güvenlik yamalarının yapılması gerekirken. Container kullanılarak yapılan sanallaştırmada sadece bir işletim sistemi bakımı yeterli olacaktır. 
