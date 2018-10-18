@@ -16,6 +16,11 @@
 * * ayrı ayrı containerlarda çalışan bileşenler gerektiği durumlarda teker teker genişletilebilir. web server isteklerini karşılamaz duruma gelirse web server'ı koyduğumuz container'ı çoğaltarak gerekli işlem gücünü sağlamış oluruz. 
 * * microservis mimarisini de desteklemektedir. "do one thing and do it well"
 
+# Mimari
+* Docker temel 2 parçadan oluşmaktadır. 1.si Linux kernel'a direkt iletişim sağlayan docker daemon, 2.si bu daemon motor ile iletişim kurmamıza olanak sağlayan Docker CLI(command line interface)
+* Docker Deamon ve Docker CLI linux üzerinde direkt olarak çalışabilmektedir. 
+* Windows ve Mac OS üzerinde ise Docker CLI çalışmaktadır. Docker Daemon ise bu işletim sistemlerinde Hypervisor, VMware, virtualbox, Hyperkit, Hyper-V yardımı ile linux üzerinde çalışmaktadır.
+
 # Terimler
 ## Image
 
