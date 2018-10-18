@@ -24,6 +24,22 @@
 * Windows ve Mac Os mimarisi ise Docker CLI -> Docker Host (Linux VM) -> Docker Daemon şeklindedir.
 
 # Terimler
-## Image
-
+## Container
+* Docker Daemon tarafından Linux çekirdeği içerisinde birbirinden izole olarak çalışan processlerin herbiridir.
+* Sanal sunucu üzerindeki çalışan her bir işletim sisteminin karşılığı Docker containerdır.
+* Container milisaniyeler içerisinde PAUSE, STOP, RESTART  edilebilir.
+## Image ve Dockerfile
+* Docker Daemon ile çalıştırılacak containerların baz alacağı işletim sistemi, image, dosya sistemi yapısı ve içerisindeki dosyaları çalıştıracak programları belirleyen dosyadır. 
+* Dockerfile ile belirlenen bir binary dosyadır.
+* Containerların iskeletini oluşturmaktadır. Her image bir Dockerfile ile tanımlanmalıdır.
+* Dockerfile içerisinde image'ın hangi image'ı miras aldığı, hangi dosyaları içerdiği ve uygulamayı hangi parametrelerle çalıştıracağı açık açık belirtilir. 
+## Docker Daemon (Docker Engine)
+* Hypervisor'un tam olarak karşılığıdır. Linux kernel'inde bulunan LXC'nin yerini almıştır. 
+* Containerların image'larda tanımlandığı şekilde birbirinden izole şekilde çalışması için ortamı sağlamaktadır.
+* Containerların yaşam döngüsü, dosya sistemi gibi işlemleri işletim sistemine yakın seviyelerde verilen CPU ve RAM sınırlamalarına göre halleden bölmdür.
+## Docker CLI (Command-Line Interface) - Docker İstemcisi
+* Kullanıcının Docker Daemon ile iletişim kurabilmesi için gerekli komut setini sağlamaktadır.
+* Registery'den yeni image indirilmesi, image'den yeni bir container ayağa kaldırılması, çalışan container'ın durdurulması, yeniden başlatılması, container'lara işlemci ve RAM sınırlarının atanması gibi komutları kullanıcıdan alarak Docker Daemon iletmesinden sorumludur. 
+## Docker Registery 
+* 
 # Uygulama
