@@ -62,3 +62,13 @@
 * docker network create --driver : yeni bir network create eder
 * docker network connect : container'a network attach eder
 * docker network disconnect : container'dan network'e attach edileni kaldırır.
+* docker container run -d --name new_nginx --network my_app_net nginx : my_app_net adında yaratılmış network  de new_nginx container oluşturur
+* docker exec -it my_nginx ping new_nginx : my_nginx container içerisinde new_nginx container ping atar
+
+
+### NOT
+*  ping atarken problem olursa aşağıdakileri yapın
+* * docker exec -it <container_id> bash komutunu çalıştır
+* * apt-get update komutunu çalıştır
+* * apt-get install iputils-ping komutunu çalıştır ve y bas 
+* * ilgili container içerisinde ping variable olmadığı için çalışmıyordur.
