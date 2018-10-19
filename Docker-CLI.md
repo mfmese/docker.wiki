@@ -49,11 +49,16 @@
 * docker exec <container_id> <command>	Çalışan bir Container içinde bir komut koşturmak için kullanılır
 * docker exec -it <container_id> /bin/bash	Çalışan bir Container içinde terminal açmak için kullanılır. İlgili Image’da /bin/bash bulunduğu varsayımı ile
 * docker attach <container_id>	Önceden detached modda -d başlatılan bir Container’a attach olmak için kullanılır
+* docker run --name mongo -d mongo : mongo image docker hub indirir ve çalıştırır.
 
-
------------------------------------------------------------
+## docker machine
 * docker-machine ls : çalışan docker bilgilerini listeler
 * docker-machine version : docker client ve server bilgilerini listeler
 * docker machine help : docker command bilgilerini listeler
 * docker-machine env default : docker environment bilgilerini listeler
-* docker run --name mongo -d mongo : mongo image docker hub indirir ve çalıştırır.
+## docker networks
+* docker network ls : network bilgilerini listeler
+* docker network inspect <network_id> : network'e ait bilgileri listeler
+* docker network create --driver : yeni bir network create eder
+* docker network connect : container'a network attach eder
+* docker network disconnect : container'dan network'e attach edileni kaldırır.
