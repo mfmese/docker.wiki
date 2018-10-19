@@ -72,3 +72,14 @@
 * * apt-get update komutunu çalıştır
 * * apt-get install iputils-ping komutunu çalıştır ve y bas 
 * * ilgili container içerisinde ping variable olmadığı için çalışmıyordur.
+
+### Centos, curl 
+* docker container run --rm -it centos:7 bash
+* yum update curl
+* ctrl + c -> pass to the docker 
+* docker container run --rm -it ubuntu:14.04 bash
+* apt-get update && apt-get install -y curl
+
+* docker container run -d --net dude --net-alias search elasticsearch:2 : dude network üzerinde alias bir network oluşturup elastic search 2 container bu network üzerinde çalıştırır.
+* docker container run --rm --net dude alpine nslookup search : dude netork üzerindeki adresleri listeler
+* docker container run --rm --net dude centos curl -s search:9200
